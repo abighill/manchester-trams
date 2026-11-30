@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Tram Times">
+<meta name="apple-mobile-web-app-title" content="Manchester Trams">
 <meta name="theme-color" content="#ffda00">
-<title>Chorlton Trams</title>
+<title>Manchester Trams</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&family=Hind:wght@500;600&display=swap">
 <style>
 *{box-sizing:border-box}html,body{margin:0}body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);-webkit-text-size-adjust:100%}[hidden]{display:none!important}
@@ -184,7 +184,7 @@ footer{font-size:13px;color:var(--muted)}
     $("stopName").textContent = stop.name;
     $("stopName").parentNode.classList.toggle("long", stop.name.length > 13);
     $("stopBtn").setAttribute("aria-label", stop.name + ". Change stop");
-    document.title = stop.name + " Trams";
+    document.title = stop.name + " | Manchester Trams";
     $("board-b").hidden = !isSplit();
     $("h-a").textContent = isSplit() ? "Towards city centre" : "All trams";
   }
