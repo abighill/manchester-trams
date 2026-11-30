@@ -114,7 +114,7 @@ footer{font-size:13px;color:var(--muted)}
       <span class="status" id="statusText">Starting up…</span>
     </div>
     <div class="notice" id="notice" hidden></div>
-    <footer>Live tram times from Transport for Greater Manchester (TfGM), updated every 30 seconds. Unofficial: if the times stop loading, TfGM may have changed something. "Double" means two trams joined together, so a longer tram at the platform. Timetabled trams, under the dotted line, are planned times only and can't show delays. Timetable: Contains Transport for Greater Manchester data. Contains OS data &copy; Crown copyright and database right 2024.</footer>
+    <footer>Live tram times from Transport for Greater Manchester (TfGM), updated every 30 seconds. Unofficial: if the times stop loading, TfGM may have changed something. "x2" means two trams joined together, so a longer tram at the platform. Timetabled trams, under the dotted line, are planned times only and can't show delays. Timetable: Contains Transport for Greater Manchester data. Contains OS data &copy; Crown copyright and database right 2024.</footer>
     <div class="glass" aria-hidden="true"></div>
   </div>
 </div>
@@ -246,7 +246,7 @@ footer{font-size:13px;color:var(--muted)}
       if (!Array.isArray(deps)) continue;
       for (const [m, dest] of deps){
         const at = mid + m * 60000;
-        if (at > now && at <= now + AHEAD_MS && typeof dest === "string") out.push({ dest, at: new Date(at), south: direction(dest) });
+        if (at > now && at <= now + AHEAD_MS && typeof dest === "string"){ const d = dest.replace(/\s+via\s.*$/i, ""); out.push({ dest: d, at: new Date(at), south: direction(d) }); }
       }
     }
     return out;
@@ -288,7 +288,7 @@ footer{font-size:13px;color:var(--muted)}
     for (const t of list){
       const mins = Math.max(0, Math.round((t.at.getTime() - now) / 60000));
       const due = /arrived/i.test(t.status) && mins === 0 ? "Here" : /departing/i.test(t.status) ? "Leaving" : mins === 0 ? "Due" : mins + " min";
-      grid.append(led(t.dest, "dest"), led(/double/i.test(t.cars) ? "Double" : "", "small"), led(due, "r"));
+      grid.append(led(t.dest, "dest"), led(/double/i.test(t.cars) ? "x2" : "", "small"), led(due, "r"));
     }
     if (later.length){
       grid.append(led("", "sep"));
