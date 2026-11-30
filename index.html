@@ -188,8 +188,14 @@ footer{font-size:13px;color:var(--muted)}
     $("board-b").hidden = !isSplit();
     $("h-a").textContent = isSplit() ? "Towards city centre" : "All trams";
   }
+  // Usage counts: tell the Worker once when the board opens and when the stop changes (not on every refresh).
+  // isNew is true the first time this device ever opens the board. Nothing identifying is sent.
+  function ping(s, isNew){
+    if (DEMO || !/\.github\.io$/.test(location.hostname)) return; // only count the real site
+    try { fetch(WORKER_URL + "hit?stop=" + encodeURIComponent(s.atco) + (isNew ? "&new=1" : ""), {cache:"no-store", keepalive:true}).catch(() => {}); } catch(e){}
+  }
   function setStop(s){
-    stop = s; remember(s);
+    stop = s; remember(s); ping(s, false);
     try { const u = new URL(location.href); u.searchParams.set("stop", s.slug); history.replaceState(null, "", u); } catch(e){}
     trams = []; lastAt = null; msgs = []; plan = [];
     showStop(); render(); refresh();
@@ -358,8 +364,11 @@ footer{font-size:13px;color:var(--muted)}
   const tick = () => { const t = new Date().toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",second:"2-digit",timeZone:"Europe/London"}); document.querySelectorAll(".clock").forEach(c => c.textContent = t); };
   tick(); setInterval(tick, 1000);
 
-  stop = startStop(); remember(stop); showStop(); render(); refresh();
+  const firstVisit = store.get("tram-stop") === null && store.get("tram-recent") === null;
+  stop = startStop(); remember(stop); showStop(); render(); refresh(); ping(stop, firstVisit);
 }
 </script>
+<!-- Cloudflare Web Analytics: page views and visitors, no cookies -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cddc09b2164f45359cc78d8e708afa9d"}'></script>
 </body>
 </html>
