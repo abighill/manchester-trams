@@ -36,7 +36,7 @@ body{background:var(--concrete);color:var(--text);font-family:var(--f-sign);font
 .board h2{margin:0;background:var(--strip);color:var(--strip-fg);font-weight:600;font-size:19px;padding:6px 14px;text-wrap:balance}
 .panel{flex:1;display:flex;flex-direction:column;background:var(--panel);padding:10px 14px 16px;
   background-image:radial-gradient(rgba(255,154,31,.06) 1px,transparent 1.2px);background-size:4px 4px}
-.grid{display:grid;grid-template-columns:minmax(0,1fr) auto auto;column-gap:16px;align-items:baseline}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;align-items:baseline}
 .pid-foot{margin-top:auto;display:grid;justify-items:center;gap:2px;padding-top:10px;text-align:center}
 .led{font-family:var(--f-led);font-weight:900;font-size:clamp(21px,5.6vw,28px);line-height:1.45;color:var(--led);
   text-shadow:0 0 6px var(--led-glow);white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -288,11 +288,11 @@ footer{font-size:13px;color:var(--muted)}
     for (const t of list){
       const mins = Math.max(0, Math.round((t.at.getTime() - now) / 60000));
       const due = /arrived/i.test(t.status) && mins === 0 ? "Here" : /departing/i.test(t.status) ? "Leaving" : mins === 0 ? "Due" : mins + " min";
-      grid.append(led(t.dest, "dest"), led(/double/i.test(t.cars) ? "x2" : "", "small"), led(due, "r"));
+      grid.append(led(t.dest + (/double/i.test(t.cars) ? " x2" : ""), "dest"), led(due, "r"));
     }
     if (later.length){
       grid.append(led("", "sep"));
-      for (const t of later) grid.append(led(t.dest, "dest sched"), led("", "small"), led(hhmm(t.at), "r sched"));
+      for (const t of later) grid.append(led(t.dest, "dest sched"), led(hhmm(t.at), "r sched"));
     }
   }
   function render(){
