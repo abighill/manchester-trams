@@ -1,0 +1,96 @@
+name: Health check
+
+# Checks the tram board twice a day. If anything is wrong this job fails,
+# and GitHub emails you about the failed run.
+on:
+  schedule:
+    - cron: "7 8,17 * * *"   # 08:07 and 17:07 UTC (an hour later in summer)
+  workflow_dispatch:          # adds a "Run workflow" button
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the board
+        run: |
+          python3 - <<'PY'
+          import json, os, re, sys, time, urllib.error, urllib.request
+          from datetime import datetime, timezone
+
+          WORKER = "https://chorlton-trams.abighill.workers.dev/"
+          STOP = "9400ZZMACHO"  # Chorlton
+          owner, repo = os.environ["GITHUB_REPOSITORY"].split("/")
+          PAGE = f"https://{owner.lower()}.github.io/{repo}/"
+          results = []
+
+          def check(name, ok, detail):
+              results.append((name, ok, detail))
+              print(("OK    " if ok else "FAIL  ") + name + ": " + detail, flush=True)
+
+          def get(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "tram-board-health-check", "Cache-Control": "no-cache"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return r.status, r.read()
+
+          # 1. Live times: the Worker returns trams for Chorlton (one retry, in case of a blip)
+          detail = ""
+          for attempt in range(2):
+              try:
+                  status, body = get(WORKER + "?stop=" + STOP)
+                  data = json.loads(body)
+                  n = len(data.get("departures") or [])
+                  if n:
+                      check("Live times", True, f"{n} trams at Chorlton")
+                      break
+                  detail = "the Worker answered but listed no trams at Chorlton"
+              except urllib.error.HTTPError as e:
+                  try:
+                      detail = f"the Worker answered {e.code}: {json.loads(e.read()).get('error', '')}"
+                  except Exception:
+                      detail = f"the Worker answered {e.code}"
+              except Exception as e:
+                  detail = f"couldn't reach the Worker ({e})"
+              if attempt == 0:
+                  time.sleep(120)
+          else:
+              check("Live times", False, detail + ". TfGM's data service may have changed")
+
+          # 2. Timetable: the nightly job has run recently
+          try:
+              s = json.load(open("timetable/_summary.json"))
+              made = datetime.fromisoformat(s["generated"])
+              hours = (datetime.now(timezone.utc) - made).total_seconds() / 3600
+              check("Timetable", hours < 36, f"last built {hours:.0f} hours ago" + ("" if hours < 36 else ": check the 'Update tram timetable' runs in the Actions tab"))
+              timetable_stops = set(s.get("by_stop", {}))
+          except Exception as e:
+              check("Timetable", False, f"couldn't read timetable/_summary.json ({e})")
+              timetable_stops = None
+
+          # 3. Stops: the picker lists the same stops as TfGM's timetable
+          page_stops = set(re.findall(r'"(9400ZZMA[A-Z0-9]{3})"', open("index.html", encoding="utf-8").read()))
+          if timetable_stops is not None:
+              added, gone = sorted(timetable_stops - page_stops), sorted(page_stops - timetable_stops)
+              names = s.get("by_stop", {})
+              msg = []
+              if added: msg.append("new in TfGM's timetable: " + ", ".join(f"{names[c]['name']} ({c})" for c in added))
+              if gone: msg.append("no longer in TfGM's timetable: " + ", ".join(gone))
+              check("Stop list", not msg, "; ".join(msg) if msg else f"all {len(page_stops)} stops match")
+
+          # 4. The page itself is up
+          try:
+              status, body = get(PAGE)
+              check("Board page", status == 200 and b"Manchester Trams" in body, f"{PAGE} answered {status}")
+          except Exception as e:
+              check("Board page", False, f"couldn't load {PAGE} ({e})")
+
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write("## Tram board health check\n\n| Check | Result |\n|---|---|\n")
+              for name, ok, d in results:
+                  f.write(f"| {name} | {'✅' if ok else '❌'} {d} |\n")
+          if not all(ok for _, ok, _ in results):
+              sys.exit(1)
+          PY
