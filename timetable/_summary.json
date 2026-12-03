@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T21:00:04+00:00",
+ "generated": "2026-12-03T02:12:20+00:00",
  "source": "https://odata.tfgm.com/opendata/downloads/TfGMgtfsnew.zip",
  "stops": 99,
  "unmatched_platforms": [],
  "by_stop": {
   "9400ZZMAABM": {
    "name": "Abraham Moss",
-   "today": 406
+   "today": 410
   },
   "9400ZZMAAIR": {
    "name": "Manchester Airport",
@@ -14,7 +14,7 @@
   },
   "9400ZZMAALT": {
    "name": "Altrincham",
-   "today": 131
+   "today": 135
   },
   "9400ZZMAAMO": {
    "name": "Ashton Moss",
@@ -46,7 +46,7 @@
   },
   "9400ZZMABKS": {
    "name": "Brooklands",
-   "today": 262
+   "today": 270
   },
   "9400ZZMABLL": {
    "name": "Benchill",
@@ -58,15 +58,15 @@
   },
   "9400ZZMABOB": {
    "name": "Besses o'th'Barn",
-   "today": 260
+   "today": 268
   },
   "9400ZZMABOW": {
    "name": "Bowker Vale",
-   "today": 260
+   "today": 268
   },
   "9400ZZMABUR": {
    "name": "Bury",
-   "today": 130
+   "today": 134
   },
   "9400ZZMABWY": {
    "name": "Broadway",
@@ -86,11 +86,11 @@
   },
   "9400ZZMACRN": {
    "name": "Cornbrook",
-   "today": 1122
+   "today": 1119
   },
   "9400ZZMACRU": {
    "name": "Crumpsall",
-   "today": 335
+   "today": 343
   },
   "9400ZZMACSS": {
    "name": "Crossacres",
@@ -110,7 +110,7 @@
   },
   "9400ZZMADNE": {
    "name": "Dane Road",
-   "today": 262
+   "today": 270
   },
   "9400ZZMADRO": {
    "name": "Droylsden",
@@ -166,7 +166,7 @@
   },
   "9400ZZMAHEA": {
    "name": "Heaton Park",
-   "today": 260
+   "today": 268
   },
   "9400ZZMAHOL": {
    "name": "Hollinwood",
@@ -218,7 +218,7 @@
   },
   "9400ZZMANAV": {
    "name": "Navigation Road",
-   "today": 262
+   "today": 270
   },
   "9400ZZMANBD": {
    "name": "Newbold",
@@ -246,7 +246,7 @@
   },
   "9400ZZMAOLD": {
    "name": "Old Trafford",
-   "today": 258
+   "today": 262
   },
   "9400ZZMAOMC": {
    "name": "Oldham Central",
@@ -278,15 +278,15 @@
   },
   "9400ZZMAPWC": {
    "name": "Prestwich",
-   "today": 260
+   "today": 268
   },
   "9400ZZMAQRD": {
    "name": "Queens Road",
-   "today": 403
+   "today": 407
   },
   "9400ZZMARAD": {
    "name": "Radcliffe",
-   "today": 260
+   "today": 268
   },
   "9400ZZMARIN": {
    "name": "Rochdale Town Centre",
@@ -314,7 +314,7 @@
   },
   "9400ZZMASFD": {
    "name": "Stretford",
-   "today": 262
+   "today": 270
   },
   "9400ZZMASHA": {
    "name": "Shaw and Crompton",
@@ -326,7 +326,7 @@
   },
   "9400ZZMASLE": {
    "name": "Sale",
-   "today": 262
+   "today": 270
   },
   "9400ZZMASQY": {
    "name": "Salford Quays",
@@ -346,11 +346,11 @@
   },
   "9400ZZMATIM": {
    "name": "Timperley",
-   "today": 262
+   "today": 270
   },
   "9400ZZMATRA": {
    "name": "Trafford Bar",
-   "today": 675
+   "today": 679
   },
   "9400ZZMATRC": {
    "name": "The Trafford Centre",
@@ -358,7 +358,7 @@
   },
   "9400ZZMAVIC": {
    "name": "Victoria",
-   "today": 744
+   "today": 748
   },
   "9400ZZMAVLG": {
    "name": "Village",
@@ -370,7 +370,7 @@
   },
   "9400ZZMAWFD": {
    "name": "Whitefield",
-   "today": 260
+   "today": 268
   },
   "9400ZZMAWFS": {
    "name": "Wharfside",
