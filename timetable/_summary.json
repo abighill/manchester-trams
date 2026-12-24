@@ -1,404 +1,404 @@
 {
- "generated": "2026-12-23T09:56:08+00:00",
+ "generated": "2026-12-24T10:18:41+00:00",
  "source": "https://odata.tfgm.com/opendata/downloads/TfGMgtfsnew.zip",
  "stops": 99,
  "unmatched_platforms": [],
  "by_stop": {
   "9400ZZMAABM": {
    "name": "Abraham Moss",
-   "today": 416
+   "today": 344
   },
   "9400ZZMAAIR": {
    "name": "Manchester Airport",
-   "today": 75
+   "today": 63
   },
   "9400ZZMAALT": {
    "name": "Altrincham",
-   "today": 143
+   "today": 112
   },
   "9400ZZMAAMO": {
    "name": "Ashton Moss",
-   "today": 152
+   "today": 128
   },
   "9400ZZMAANC": {
    "name": "Anchorage",
-   "today": 260
+   "today": 224
   },
   "9400ZZMAAUD": {
    "name": "Audenshaw",
-   "today": 152
+   "today": 128
   },
   "9400ZZMAAUL": {
    "name": "Ashton-under-Lyne",
-   "today": 76
+   "today": 64
   },
   "9400ZZMAAWT": {
    "name": "Ashton West",
-   "today": 152
+   "today": 128
   },
   "9400ZZMABAG": {
    "name": "Baguley",
-   "today": 150
+   "today": 126
   },
   "9400ZZMABAR": {
    "name": "Barlow Moor Road",
-   "today": 150
+   "today": 126
   },
   "9400ZZMABKS": {
    "name": "Brooklands",
-   "today": 286
+   "today": 224
   },
   "9400ZZMABLL": {
    "name": "Benchill",
-   "today": 150
+   "today": 126
   },
   "9400ZZMABNR": {
    "name": "Burton Road",
-   "today": 260
+   "today": 224
   },
   "9400ZZMABOB": {
    "name": "Besses o'th'Barn",
-   "today": 270
+   "today": 222
   },
   "9400ZZMABOW": {
    "name": "Bowker Vale",
-   "today": 270
+   "today": 222
   },
   "9400ZZMABUR": {
    "name": "Bury",
-   "today": 135
+   "today": 111
   },
   "9400ZZMABWY": {
    "name": "Broadway",
-   "today": 150
+   "today": 126
   },
   "9400ZZMACEM": {
    "name": "Cemetery Road",
-   "today": 152
+   "today": 128
   },
   "9400ZZMACHO": {
    "name": "Chorlton",
-   "today": 410
+   "today": 350
   },
   "9400ZZMACLN": {
    "name": "Clayton Hall",
-   "today": 152
+   "today": 128
   },
   "9400ZZMACRN": {
    "name": "Cornbrook",
-   "today": 1142
+   "today": 963
   },
   "9400ZZMACRU": {
    "name": "Crumpsall",
-   "today": 345
+   "today": 285
   },
   "9400ZZMACSS": {
    "name": "Crossacres",
-   "today": 150
+   "today": 126
   },
   "9400ZZMACTP": {
    "name": "Central Park",
-   "today": 264
+   "today": 224
   },
   "9400ZZMADER": {
    "name": "Derker",
-   "today": 264
+   "today": 224
   },
   "9400ZZMADID": {
    "name": "Didsbury Village",
-   "today": 260
+   "today": 224
   },
   "9400ZZMADNE": {
    "name": "Dane Road",
-   "today": 286
+   "today": 224
   },
   "9400ZZMADRO": {
    "name": "Droylsden",
-   "today": 152
+   "today": 128
   },
   "9400ZZMAECC": {
    "name": "Eccles",
-   "today": 75
+   "today": 63
   },
   "9400ZZMAECS": {
    "name": "Etihad Campus",
-   "today": 232
+   "today": 195
   },
   "9400ZZMAEDY": {
    "name": "East Didsbury",
-   "today": 130
+   "today": 112
   },
   "9400ZZMAELN": {
    "name": "Edge Lane",
-   "today": 152
+   "today": 128
   },
   "9400ZZMAEVC": {
    "name": "Trafford Palazzo",
-   "today": 150
+   "today": 126
   },
   "9400ZZMAEXC": {
    "name": "Exchange Quay",
-   "today": 260
+   "today": 224
   },
   "9400ZZMAEXS": {
    "name": "Exchange Square",
-   "today": 410
+   "today": 350
   },
   "9400ZZMAFIR": {
    "name": "Firswood",
-   "today": 400
+   "today": 340
   },
   "9400ZZMAFRE": {
    "name": "Freehold",
-   "today": 264
+   "today": 224
   },
   "9400ZZMAFWH": {
    "name": "Failsworth",
-   "today": 264
+   "today": 224
   },
   "9400ZZMAGMX": {
    "name": "Deansgate-Castlefield",
-   "today": 1123
+   "today": 945
   },
   "9400ZZMAHCY": {
    "name": "Harbour City",
-   "today": 260
+   "today": 224
   },
   "9400ZZMAHEA": {
    "name": "Heaton Park",
-   "today": 270
+   "today": 222
   },
   "9400ZZMAHOL": {
    "name": "Hollinwood",
-   "today": 264
+   "today": 224
   },
   "9400ZZMAHTN": {
    "name": "Holt Town",
-   "today": 312
+   "today": 262
   },
   "9400ZZMAIWM": {
    "name": "Imperial War Museum",
-   "today": 150
+   "today": 126
   },
   "9400ZZMAKNY": {
    "name": "Kingsway Business Park",
-   "today": 152
+   "today": 124
   },
   "9400ZZMALDY": {
    "name": "Ladywell",
-   "today": 150
+   "today": 126
   },
   "9400ZZMALWY": {
    "name": "Langworthy",
-   "today": 150
+   "today": 126
   },
   "9400ZZMAMCU": {
    "name": "MediaCityUK",
-   "today": 88
+   "today": 70
   },
   "9400ZZMAMFT": {
    "name": "Martinscroft",
-   "today": 150
+   "today": 126
   },
   "9400ZZMAMIL": {
    "name": "Milnrow",
-   "today": 152
+   "today": 124
   },
   "9400ZZMAMKT": {
    "name": "Market Street",
-   "today": 444
+   "today": 362
   },
   "9400ZZMAMON": {
    "name": "Monsall",
-   "today": 259
+   "today": 221
   },
   "9400ZZMAMRD": {
    "name": "Moor Road",
-   "today": 150
+   "today": 126
   },
   "9400ZZMANAV": {
    "name": "Navigation Road",
-   "today": 286
+   "today": 224
   },
   "9400ZZMANBD": {
    "name": "Newbold",
-   "today": 152
+   "today": 124
   },
   "9400ZZMANEW": {
    "name": "Newton Heath and Moston",
-   "today": 264
+   "today": 224
   },
   "9400ZZMANHY": {
    "name": "Newhey",
-   "today": 152
+   "today": 124
   },
   "9400ZZMANIS": {
    "name": "New Islington",
-   "today": 312
+   "today": 262
   },
   "9400ZZMANMR": {
    "name": "Northern Moor",
-   "today": 150
+   "today": 126
   },
   "9400ZZMAOKS": {
    "name": "Oldham King Street",
-   "today": 264
+   "today": 224
   },
   "9400ZZMAOLD": {
    "name": "Old Trafford",
-   "today": 279
+   "today": 221
   },
   "9400ZZMAOMC": {
    "name": "Oldham Central",
-   "today": 264
+   "today": 224
   },
   "9400ZZMAOMP": {
    "name": "Oldham Mumps",
-   "today": 264
+   "today": 224
   },
   "9400ZZMAPAR": {
    "name": "Parkway",
-   "today": 150
+   "today": 126
   },
   "9400ZZMAPGD": {
    "name": "Piccadilly Gardens",
-   "today": 570
+   "today": 484
   },
   "9400ZZMAPIC": {
    "name": "Piccadilly",
-   "today": 441
+   "today": 373
   },
   "9400ZZMAPLL": {
    "name": "Peel Hall",
-   "today": 150
+   "today": 126
   },
   "9400ZZMAPOM": {
    "name": "Pomona",
-   "today": 410
+   "today": 350
   },
   "9400ZZMAPWC": {
    "name": "Prestwich",
-   "today": 270
+   "today": 222
   },
   "9400ZZMAQRD": {
    "name": "Queens Road",
-   "today": 413
+   "today": 341
   },
   "9400ZZMARAD": {
    "name": "Radcliffe",
-   "today": 270
+   "today": 222
   },
   "9400ZZMARIN": {
    "name": "Rochdale Town Centre",
-   "today": 76
+   "today": 62
   },
   "9400ZZMARND": {
    "name": "Roundthorn",
-   "today": 150
+   "today": 126
   },
   "9400ZZMARRS": {
    "name": "Rochdale Railway Station",
-   "today": 152
+   "today": 124
   },
   "9400ZZMARWD": {
    "name": "Robinswood Road",
-   "today": 150
+   "today": 126
   },
   "9400ZZMASCH": {
    "name": "South Chadderton",
-   "today": 264
+   "today": 224
   },
   "9400ZZMASDW": {
    "name": "Shadowmoss",
-   "today": 150
+   "today": 126
   },
   "9400ZZMASFD": {
    "name": "Stretford",
-   "today": 286
+   "today": 224
   },
   "9400ZZMASHA": {
    "name": "Shaw and Crompton",
-   "today": 208
+   "today": 174
   },
   "9400ZZMASHU": {
    "name": "Shudehill",
-   "today": 444
+   "today": 362
   },
   "9400ZZMASLE": {
    "name": "Sale",
-   "today": 286
+   "today": 224
   },
   "9400ZZMASQY": {
    "name": "Salford Quays",
-   "today": 260
+   "today": 224
   },
   "9400ZZMASTP": {
    "name": "St Peter's Square",
-   "today": 1104
+   "today": 926
   },
   "9400ZZMASTW": {
    "name": "St Werburgh's Road",
-   "today": 410
+   "today": 350
   },
   "9400ZZMASWP": {
    "name": "Sale Water Park",
-   "today": 150
+   "today": 126
   },
   "9400ZZMATIM": {
    "name": "Timperley",
-   "today": 286
+   "today": 224
   },
   "9400ZZMATRA": {
    "name": "Trafford Bar",
-   "today": 693
+   "today": 578
   },
   "9400ZZMATRC": {
    "name": "The Trafford Centre",
-   "today": 75
+   "today": 63
   },
   "9400ZZMAVIC": {
    "name": "Victoria",
-   "today": 759
+   "today": 632
   },
   "9400ZZMAVLG": {
    "name": "Village",
-   "today": 150
+   "today": 126
   },
   "9400ZZMAVPK": {
    "name": "Velopark",
-   "today": 152
+   "today": 128
   },
   "9400ZZMAWFD": {
    "name": "Whitefield",
-   "today": 270
+   "today": 222
   },
   "9400ZZMAWFS": {
    "name": "Wharfside",
-   "today": 150
+   "today": 126
   },
   "9400ZZMAWIT": {
    "name": "Withington",
-   "today": 260
+   "today": 224
   },
   "9400ZZMAWPK": {
    "name": "Wythenshawe Park",
-   "today": 150
+   "today": 126
   },
   "9400ZZMAWST": {
    "name": "Weaste",
-   "today": 150
+   "today": 126
   },
   "9400ZZMAWTD": {
    "name": "West Didsbury",
-   "today": 260
+   "today": 224
   },
   "9400ZZMAWWD": {
    "name": "Westwood",
-   "today": 264
+   "today": 224
   },
   "9400ZZMAWYT": {
    "name": "Wythenshawe Town Centre",
-   "today": 150
+   "today": 126
   }
  }
 }
